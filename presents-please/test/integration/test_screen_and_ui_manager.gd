@@ -28,7 +28,6 @@ func test_game_scene_updates_ui_from_day_manager_signals():
 	add_child_autofree(game_scene)
 
 	var day_manager = autofree(DayManager.new())
-	day_manager.setup(PresentGenerator.new())
 	game_scene.setup(day_manager)
 
 	day_manager.start_day()

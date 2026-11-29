@@ -5,9 +5,7 @@ var generator: PresentGenerator
 
 
 func before_each():
-	generator = PresentGenerator.new()
 	day_manager = autofree(DayManager.new())
-	day_manager.setup(generator)
 	watch_signals(day_manager)
 
 
