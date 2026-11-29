@@ -10,8 +10,6 @@
 [node name="Main" type="Node" unique_id=1518980851]
 script = ExtResource("1_sugp2")
 
-[node name="World" type="Node2D" parent="." unique_id=1280744258]
-
 [node name="DayManager" type="Node" parent="." unique_id=275783428]
 script = ExtResource("2_jyhfs")
 

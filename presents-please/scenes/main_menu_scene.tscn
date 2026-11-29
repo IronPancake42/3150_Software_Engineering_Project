@@ -1,6 +1,9 @@
 [gd_scene format=3 uid="uid://bh2r2153a15p2"]
 
 [ext_resource type="Script" uid="uid://fd8rn5loqq50" path="res://scripts/main_menu_scene.gd" id="1_xhf6x"]
+[ext_resource type="Texture2D" uid="uid://db1bqptxbg2ws" path="res://assets/textures_psx/workshop.png" id="2_sb6w7"]
+[ext_resource type="Script" uid="uid://clsl760g6fylg" path="res://scripts/animated_button.gd" id="2_vfskp"]
+[ext_resource type="Texture2D" uid="uid://ci61g6n456qkj" path="res://assets/textures_psx/elf.png" id="4_yj20m"]
 
 [node name="MainMenuScene" type="Control" unique_id=652815681]
 layout_mode = 3
@@ -11,6 +14,11 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_xhf6x")
 
+[node name="Workshop" type="Sprite2D" parent="." unique_id=297907160]
+position = Vector2(576, 336)
+scale = Vector2(1.1425784, 0.74902344)
+texture = ExtResource("2_sb6w7")
+
 [node name="PlayButton" type="Button" parent="." unique_id=860578435]
 layout_mode = 1
 anchors_preset = -1
@@ -20,7 +28,12 @@ offset_right = 776.0
 offset_bottom = 309.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_default_cursor_shape = 2
 text = "PLAY"
+
+[node name="AnimatedButtonModule" type="Node" parent="PlayButton" unique_id=1673456205]
+script = ExtResource("2_vfskp")
+metadata/_custom_type_script = "uid://clsl760g6fylg"
 
 [node name="QuitButton" type="Button" parent="." unique_id=14134911]
 layout_mode = 1
@@ -28,7 +41,17 @@ offset_left = 376.0
 offset_top = 339.0
 offset_right = 776.0
 offset_bottom = 399.0
+mouse_default_cursor_shape = 2
 text = "QUIT"
+
+[node name="AnimatedButtonModule" type="Node" parent="QuitButton" unique_id=1612605404]
+script = ExtResource("2_vfskp")
+metadata/_custom_type_script = "uid://clsl760g6fylg"
+
+[node name="Elf" type="Sprite2D" parent="." unique_id=1678519760]
+position = Vector2(95, 536.00006)
+scale = Vector2(0.30273438, 0.35351563)
+texture = ExtResource("4_yj20m")
 
 [connection signal="pressed" from="PlayButton" to="." method="_on_play_button_pressed"]
 [connection signal="pressed" from="QuitButton" to="." method="_on_quit_button_pressed"]

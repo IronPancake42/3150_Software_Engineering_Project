@@ -19,11 +19,16 @@ config/icon="res://icon.svg"
 
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
-mouse_cursor/custom_image="uid://c7he836phd8tf"
+mouse_cursor/custom_image="uid://gdnyyk15j7to"
 
 [editor_plugins]
 
 enabled=PackedStringArray("res://addons/gut/plugin.cfg", "res://addons/psx_texture_prep/plugin.cfg", "res://addons/terminal/plugin.cfg")
+
+[gui]
+
+theme/custom="uid://ctiq3yv81redk"
+theme/custom_font="uid://cp7anx3sqd7qt"
 
 [physics]
 

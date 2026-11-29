@@ -10,10 +10,7 @@ var total_presents := 5
 var current_present := 0
 
 var current_pair: PresentPair
-var present_generator: PresentGenerator
-
-func setup(generator: PresentGenerator) -> void:
-	present_generator = generator
+var present_generator := PresentGenerator.new()
 
 func reset() -> void:
 	current_day = 0
