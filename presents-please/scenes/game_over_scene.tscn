@@ -2,8 +2,6 @@
 
 [ext_resource type="Script" uid="uid://de7hnudhblhjb" path="res://scripts/game_over_scene.gd" id="1_64dwf"]
 [ext_resource type="Script" uid="uid://clsl760g6fylg" path="res://scripts/animated_button.gd" id="2_ny7m6"]
-[ext_resource type="Texture2D" uid="uid://db1bqptxbg2ws" path="res://assets/textures_psx/workshop.png" id="2_weh2h"]
-[ext_resource type="Texture2D" uid="uid://ci61g6n456qkj" path="res://assets/textures_psx/elf.png" id="4_jy0sy"]
 
 [node name="GameOverScene" type="Control" unique_id=1060528095]
 layout_mode = 3
@@ -13,11 +11,6 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_64dwf")
-
-[node name="Workshop" type="Sprite2D" parent="." unique_id=460750753]
-position = Vector2(576, 336)
-scale = Vector2(1.1425784, 0.74902344)
-texture = ExtResource("2_weh2h")
 
 [node name="RestartButton" type="Button" parent="." unique_id=1955402488]
 layout_mode = 1
@@ -72,11 +65,6 @@ offset_right = 696.0
 offset_bottom = 134.0
 text = "GAME OVER"
 horizontal_alignment = 1
-
-[node name="Elf" type="Sprite2D" parent="." unique_id=1976932252]
-position = Vector2(95, 536.00006)
-scale = Vector2(0.30273438, 0.35351563)
-texture = ExtResource("4_jy0sy")
 
 [connection signal="pressed" from="RestartButton" to="." method="_on_restart_button_pressed"]
 [connection signal="pressed" from="QuitButton" to="." method="_on_quit_button_pressed"]

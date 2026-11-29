@@ -2,18 +2,11 @@
 
 [ext_resource type="Script" uid="uid://bm41xo8oofe1f" path="res://scripts/game_scene.gd" id="1_onqr8"]
 [ext_resource type="Texture2D" uid="uid://ce0ervwpval4" path="res://icon.svg" id="2_onqr8"]
-[ext_resource type="Texture2D" uid="uid://db1bqptxbg2ws" path="res://assets/textures_psx/workshop.png" id="2_y3j0m"]
 [ext_resource type="Script" uid="uid://clsl760g6fylg" path="res://scripts/animated_button.gd" id="3_ycayy"]
 [ext_resource type="Texture2D" uid="uid://bcrlgxal3331d" path="res://assets/textures_psx/scroll.png" id="4_rurhu"]
-[ext_resource type="Texture2D" uid="uid://ci61g6n456qkj" path="res://assets/textures_psx/elf.png" id="5_rurhu"]
 
 [node name="GameScene" type="Node2D" unique_id=686131919]
 script = ExtResource("1_onqr8")
-
-[node name="Workshop" type="Sprite2D" parent="." unique_id=150962381]
-position = Vector2(576, 336)
-scale = Vector2(1.1425784, 0.74902344)
-texture = ExtResource("2_y3j0m")
 
 [node name="PresentSprite2D" type="Sprite2D" parent="." unique_id=1637432805]
 position = Vector2(562, 258)
@@ -79,11 +72,6 @@ offset_top = 36.0
 offset_right = 141.0
 offset_bottom = 86.0
 text = "MISTAKES:"
-
-[node name="Elf" type="Sprite2D" parent="." unique_id=1922308727]
-position = Vector2(95, 536.00006)
-scale = Vector2(0.30273438, 0.35351563)
-texture = ExtResource("5_rurhu")
 
 [connection signal="pressed" from="UI/BurnButton" to="." method="_on_burn_button_pressed"]
 [connection signal="pressed" from="UI/ProceedButton" to="." method="_on_proceed_button_pressed"]

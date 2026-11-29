@@ -32,3 +32,5 @@ func _on_anim_button_button_down() -> void:
 	reset_tween()
 	tween.tween_property(button, ^"offset_transform_scale", squash_scale_amount, animation_duration / 2).set_trans(Tween.TRANS_QUAD)
 	tween.tween_property(button, ^"offset_transform_scale", scale_amount, animation_duration).set_trans(Tween.TRANS_ELASTIC)
+	
+	SoundPlayer.play()

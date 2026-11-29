@@ -1,14 +1,22 @@
 [gd_scene format=3 uid="uid://c480k8stmbxwk"]
 
 [ext_resource type="Script" uid="uid://dbsvo8bdbvw4m" path="res://scripts/game_manager.gd" id="1_sugp2"]
+[ext_resource type="Texture2D" uid="uid://db1bqptxbg2ws" path="res://assets/textures_psx/workshop.png" id="2_choun"]
 [ext_resource type="Script" uid="uid://du5w7sdrgtsri" path="res://scripts/day_manager.gd" id="2_jyhfs"]
 [ext_resource type="Script" uid="uid://py5urwgmrmiw" path="res://scripts/screen_manager.gd" id="3_tbgi4"]
 [ext_resource type="PackedScene" uid="uid://bh2r2153a15p2" path="res://scenes/main_menu_scene.tscn" id="4_tefeu"]
 [ext_resource type="PackedScene" uid="uid://vknu5kml037r" path="res://scenes/game_over_scene.tscn" id="5_o6xl0"]
 [ext_resource type="PackedScene" uid="uid://no7c04xu3654" path="res://scenes/game_scene.tscn" id="6_tipki"]
+[ext_resource type="AudioStream" uid="uid://buu74mi7xoeq2" path="res://assets/music/dwy-tape-no.wav" id="7_o6xl0"]
+[ext_resource type="Texture2D" uid="uid://ci61g6n456qkj" path="res://assets/textures_psx/elf.png" id="10_ya4ey"]
 
 [node name="Main" type="Node" unique_id=1518980851]
 script = ExtResource("1_sugp2")
+
+[node name="Workshop" type="Sprite2D" parent="." unique_id=21738772]
+position = Vector2(576, 336)
+scale = Vector2(1.1425784, 0.74902344)
+texture = ExtResource("2_choun")
 
 [node name="DayManager" type="Node" parent="." unique_id=275783428]
 script = ExtResource("2_jyhfs")
@@ -24,3 +32,15 @@ layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
+
+[node name="MusicPlayer" type="AudioStreamPlayer2D" parent="." unique_id=451593191]
+position = Vector2(583, 319)
+stream = ExtResource("7_o6xl0")
+volume_db = -10.0
+autoplay = true
+
+[node name="Elf" type="Sprite2D" parent="." unique_id=671062380]
+visible = false
+position = Vector2(95, 536.00006)
+scale = Vector2(0.30273438, 0.35351563)
+texture = ExtResource("10_ya4ey")
