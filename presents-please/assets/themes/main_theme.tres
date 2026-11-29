@@ -1,0 +1,21 @@
+[gd_resource type="Theme" format=3 uid="uid://ctiq3yv81redk"]
+
+[ext_resource type="FontFile" uid="uid://cp7anx3sqd7qt" path="res://assets/fonts/FontdinerSwanky-Regular.ttf" id="1_3f3va"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3f3va"]
+bg_color = Color(0.6663301, 0.18499935, 0.23117745, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rurhu"]
+bg_color = Color(0.2730781, 0.460226, 0.27444765, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lxams"]
+bg_color = Color(0.52576137, 0.14623362, 0.11971053, 1)
+
+[resource]
+Button/font_sizes/font_size = 32
+Button/fonts/font = ExtResource("1_3f3va")
+Button/styles/hover = SubResource("StyleBoxFlat_3f3va")
+Button/styles/normal = SubResource("StyleBoxFlat_rurhu")
+Button/styles/pressed = SubResource("StyleBoxFlat_lxams")
+Label/font_sizes/font_size = 32
+Label/fonts/font = ExtResource("1_3f3va")

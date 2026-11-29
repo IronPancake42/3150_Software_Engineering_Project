@@ -19,7 +19,7 @@ func set_day(day: int) -> void:
 
 func present_changed(present_pair: PresentPair) -> void:
 	letter_content_label.text = present_pair.letter.letter_content
-	var path = "res://assets_psx/" + present_pair.present.asset + ".png"
+	var path = "res://assets/textures_psx/" + present_pair.present.asset + ".png"
 	if ResourceLoader.exists(path):
 		var texture: Texture2D = load(path)
 		present_sprite_2d.texture = texture
