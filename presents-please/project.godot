@@ -19,7 +19,7 @@ config/icon="res://icon.svg"
 
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
-mouse_cursor/custom_image="uid://c7he836phd8tf"
+mouse_cursor/custom_image="uid://gdnyyk15j7to"
 
 [editor_plugins]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bfjb01gf3duyq"
-path="res://.godot/imported/AmongUs.png-ad661215be253693bdcf420184c74b7a.ctex"
+uid="uid://bvecf73hilth1"
+path="res://.godot/imported/amongus.png-b72189fed092dc477ffc061d647a60cf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets_psx/AmongUs.png"
-dest_files=["res://.godot/imported/AmongUs.png-ad661215be253693bdcf420184c74b7a.ctex"]
+source_file="res://assets_psx/amongus.png"
+dest_files=["res://.godot/imported/amongus.png-b72189fed092dc477ffc061d647a60cf.ctex"]
 
 [params]
 

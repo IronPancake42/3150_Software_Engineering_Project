@@ -30,7 +30,8 @@ func generate_pair() -> PresentPair:
 	
 	return PresentPair.new(present, letter)
 
-#https://www.reddit.com/r/learnjavascript/s/X5xhABLTgf
+# Helper
+# Source for getting different variant: https://www.reddit.com/r/learnjavascript/s/X5xhABLTgf
 func get_different_variant(original: int, max_variants: int) -> int:
 	var variant = randi_range(1, max_variants - 1)
 	if variant >= original:

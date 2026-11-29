@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bqd6s7aplrnfr"
-path="res://.godot/imported/Banana.png-63b3e71a1c68d0770cb40f8222204863.ctex"
+uid="uid://cv6j8byc4d1u2"
+path="res://.godot/imported/banana.png-8586341c306c23cb66a657b2cacbb4be.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets_psx/Banana.png"
-dest_files=["res://.godot/imported/Banana.png-63b3e71a1c68d0770cb40f8222204863.ctex"]
+source_file="res://assets_psx/banana.png"
+dest_files=["res://.godot/imported/banana.png-8586341c306c23cb66a657b2cacbb4be.ctex"]
 
 [params]
 

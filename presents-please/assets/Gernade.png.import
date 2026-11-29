@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b0iwd52cfnqtr"
-path="res://.godot/imported/Gernade.png-7f4c98fdde2b10313e47cec9852df627.ctex"
+path="res://.godot/imported/gernade.png-49837069c819bdaf0fa6725c573db697.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/Gernade.png"
-dest_files=["res://.godot/imported/Gernade.png-7f4c98fdde2b10313e47cec9852df627.ctex"]
+source_file="res://assets/gernade.png"
+dest_files=["res://.godot/imported/gernade.png-49837069c819bdaf0fa6725c573db697.ctex"]
 
 [params]
 

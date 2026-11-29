@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://brjeossnox11g"
-path="res://.godot/imported/Gernade.png-1cbe3b236897ed1a4fb892faef878193.ctex"
+uid="uid://db5vtn8hhfpse"
+path="res://.godot/imported/gernade.png-9957aeaa8c17adf642895554dc764a96.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets_psx/Gernade.png"
-dest_files=["res://.godot/imported/Gernade.png-1cbe3b236897ed1a4fb892faef878193.ctex"]
+source_file="res://assets_psx/gernade.png"
+dest_files=["res://.godot/imported/gernade.png-9957aeaa8c17adf642895554dc764a96.ctex"]
 
 [params]
 

@@ -4,17 +4,18 @@ extends Node
 @onready var day_manager: DayManager = $DayManager
 @onready var screen_manager: ScreenManager = $ScreenManager
 
-var present_generator = PresentGenerator.new()
 var mistakes := 0
 
 func _ready() -> void:
 	show_main_menu()
-	present_generator = PresentGenerator.new()
-	day_manager.setup(present_generator)
+	# Listen to day manager last day signal
 	day_manager.last_day_ended.connect(end_game)
 
+# Helper function
 func show_main_menu() -> void:
+	# Change scene to main menu
 	screen_manager.show_main_menu()
+	# Listen to screen button signals
 	var screen = screen_manager.current_screen
 	screen.play_request.connect(start_game)
 	screen.quit_request.connect(quit_game)
@@ -25,10 +26,14 @@ func start_game() -> void:
 	day_manager.start_day()
 	mistakes = 0
 
+# Helper function
 func show_game() -> void:
+	# Change scene to game screen
 	screen_manager.show_game()
 	var screen = screen_manager.current_screen
+	# Give game screen access to the day manager
 	screen.setup(day_manager)
+	# Listen to screen button signals
 	screen.decision_request.connect(decide)
 
 func decide(defect: bool) -> void:
@@ -42,17 +47,16 @@ func decide(defect: bool) -> void:
 func end_game(win: bool) -> void:
 	show_game_over(win)
 
+# Helper function
 func show_game_over(win: bool) -> void:
+	# Change scene to stats
 	screen_manager.show_game_over()
 	var screen = screen_manager.current_screen
+	# Pass stats to the stats screen
 	screen.setup(win, day_manager.current_day, mistakes)
+	# Listen to screen button signals
 	screen.restart_request.connect(start_game)
 	screen.quit_request.connect(quit_game)
 
 func quit_game() -> void:
 	get_tree().quit()
-
-#
-## Called every frame. 'delta' is the elapsed time since the previous frame.
-#func _process(delta: float) -> void:
-	#pass
