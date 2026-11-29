@@ -10,6 +10,9 @@ func _ready() -> void:
 	show_main_menu()
 	# Listen to day manager last day signal
 	day_manager.last_day_ended.connect(end_game)
+	
+	var hand_texture = load("res://assets_psx/hand2.png")
+	Input.set_custom_mouse_cursor(hand_texture, Input.CURSOR_POINTING_HAND)
 
 # Helper function
 func show_main_menu() -> void:

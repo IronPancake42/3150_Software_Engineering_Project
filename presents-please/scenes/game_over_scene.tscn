@@ -20,6 +20,7 @@ offset_right = 776.0
 offset_bottom = 309.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_default_cursor_shape = 2
 text = "RESTART"
 
 [node name="QuitButton" type="Button" parent="." unique_id=619404157]
@@ -28,6 +29,7 @@ offset_left = 376.0
 offset_top = 339.0
 offset_right = 776.0
 offset_bottom = 399.0
+mouse_default_cursor_shape = 2
 text = "QUIT"
 
 [node name="DaysLabel" type="Label" parent="." unique_id=1147095475]
