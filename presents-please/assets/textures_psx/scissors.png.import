@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://6hbg2e660a8y"
-path="res://.godot/imported/scisors.png-8f5d391bd056db9154d310ba0ad4eabd.ctex"
+uid="uid://cw2038o70hj7y"
+path="res://.godot/imported/scissors.png-668821947090392ebaad23fe7e4cf905.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures/scisors.png"
-dest_files=["res://.godot/imported/scisors.png-8f5d391bd056db9154d310ba0ad4eabd.ctex"]
+source_file="res://assets/textures_psx/scissors.png"
+dest_files=["res://.godot/imported/scissors.png-668821947090392ebaad23fe7e4cf905.ctex"]
 
 [params]
 

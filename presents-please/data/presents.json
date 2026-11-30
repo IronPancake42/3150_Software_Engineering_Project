@@ -1,19 +1,342 @@
 [
-	{
-		"names": [
-			"Teddy Bear",
-			"Pink Teddy Bear",
-			"Freddy Fazbear"
-		],
-		"assets": [
-			"bunny1",
-			"bunny2",
-			"bunnyrabbit"
-		],
-		"letter_contents": [
-			"Dear Santa, I want a soft bear this Chistmas",
-			"Pink Teddy Bear please please please please please",
-			"OR OR OR OR OR OR OR"
-		]
-	}
+  {
+	"names": [
+	  "White Bunny",
+	  "Blue Bunny",
+      "Real Bunny"
+	],
+	"assets": [
+	  "bunny1",
+	  "bunny2",
+      "bunnyrabbit"
+	],
+	"letter_contents": [
+	  "Dear Santa, I want a fluffy white bunny for Christmas. Please make sure it's soft enough to cuddle!",
+	  "I saw a bunny wearing blue and red in the toy store. I NEED THAT ONE. Especially the red pants.",
+      "Dear Santa, I don't want a stuffed animal. I want an actual living bunny. My parents said no, but you're Santa."
+	]
+  },
+  {
+	"names": [
+	  "Blue Race Car",
+	  "Black Race Car",
+      "Yellow Race Car"
+	],
+	"assets": [
+	  "car1",
+	  "car2",
+      "car3"
+	],
+	"letter_contents": [
+	  "I want a blue racing car with a red stripe. It should have the number nine on it because that's my lucky number!",
+	  "My brother has a car with colorful stripes. I want something more serious. Black, with gray lines. No numbers!",
+      "I want a yellow racing car! It should have the same number as my favorite football player."
+	]
+  },
+  {
+	"names": [
+	  "White D Car",
+	  "Blue Pattern Car",
+      "Red Pattern Car"
+	],
+	"assets": [
+	  "car4",
+	  "car5",
+      "car6"
+	],
+	"letter_contents": [
+	  "Please get me a white car with the letter D on it. I don't know what D stands for, but it looks cool.",
+	  "I want a blue car with a white pattern. No letters or numbers, just a nice pattern!",
+      "My favorite color is red, but I also really like blue wheels. Can I have a red car with blue wheels and a white pattern?"
+	]
+  },
+  {
+	"names": [
+	  "PlayStation Controller",
+	  "Blue GameCube Controller",
+      "White GameCube Controller"
+	],
+	"assets": [
+	  "controller1",
+	  "controller2",
+      "controller3"
+	],
+	"letter_contents": [
+	  "Dear Santa, I need a controller for my PlayStation 4. Please don't get me an Xbox one!",
+	  "I found my dad's old GameCube and I want a controller for it. Blue would be awesome!",
+      "I already have a blue controller for my GameCube. Could you get me a white one instead?"
+	]
+  },
+  {
+	"names": [
+	  "Xbox Controller",
+	  "TV Remote",
+      "Walkie Talkie"
+	],
+	"assets": [
+	  "controller4",
+	  "remote",
+      "radio"
+	],
+	"letter_contents": [
+	  "I want a gray controller for my Xbox. My old one is broken because my brother threw it at the TV.",
+	  "I keep losing the thing that changes channels on my television. Can I get a white one?",
+      "I want to talk to my friends from across the neighborhood without using a phone. Something orange would be nice!"
+	]
+  },
+  {
+	"names": [
+	  "Brown Bear",
+	  "Brown Yeti",
+      "White Seal"
+	],
+	"assets": [
+	  "plush1",
+	  "plush2",
+      "plush3"
+	],
+	"letter_contents": [
+	  "I've always wanted a brown bear! A stuffed one, obviously. I don't think my apartment is big enough for the real thing.",
+	  "I want something that looks like it came from the mountains. Brown, furry, and preferably with a face only a mother could love.",
+      "My favorite animal is the seal! Please get me a white plush one. It doesn't need to be able to swim."
+	]
+  },
+  {
+	"names": [
+	  "Kirby",
+	  "Gengar",
+      "Jigglypuff"
+	],
+	"assets": [
+	  "plush4",
+	  "pokemon1",
+      "pokemon2"
+	],
+	"letter_contents": [
+	  "I want the pink round character who can inhale people and steal their powers. I think his name is Kirby!",
+	  "My favorite Pokemon is purple, has a big smile, and looks like it enjoys causing problems.",
+      "I want a pink Pokemon that sings people to sleep. Please make sure it has its signature hair curl!"
+	]
+  },
+  {
+	"names": [
+	  "Voodoo Doll",
+	  "Among Us Plush",
+      "Old Doll"
+	],
+	"assets": [
+	  "plush5",
+	  "plush6",
+      "doll"
+	],
+	"letter_contents": [
+	  "Dear Santa, I need a small doll that I can use to transfer all my pain to. Preferably something with pins included.",
+	  "I want a purple crewmate. I promise I'm not the impostor. Please don't eject me.",
+      "My grandmother had a very old doll in her attic. It used to move around at night. I'd like one just like it!"
+	]
+  },
+  {
+	"names": [
+	  "Baking Powder",
+	  "Banana",
+      "Croissant"
+	],
+	"assets": [
+	  "baking_powder",
+	  "banana",
+      "croissant"
+	],
+	"letter_contents": [
+	  "Dear Santa, I'm trying to bake a cake but it refuses to rise. I think I'm missing that white powder that makes everything bigger.",
+	  "I want a yellow fruit. It comes in a curved shape, monkeys seem to love it, and it has its own natural packaging.",
+      "Could I get one of those flaky French breakfast things? The one shaped like a crescent moon."
+	]
+  },
+  {
+	"names": [
+	  "Excel Candies",
+	  "Jelly Beans",
+      "Cylinder Candy"
+	],
+	"assets": [
+	  "candies1",
+	  "candies2",
+      "candies3"
+	],
+	"letter_contents": [
+	  "My dad says I spend too much time on spreadsheets. I want some Excel for Christmas, but the kind you can eat. Green packaging, please!",
+	  "I want a bag of tiny colorful beans. They don't need to be nutritious, and they definitely shouldn't be actual beans.",
+      "I want a hard candy that looks like a little cylinder. Something I can suck on for hours."
+	]
+  },
+  {
+	"names": [
+	  "Hot Sauce",
+	  "Chocolate Candy",
+      "Chocolate Chip Cookies"
+	],
+	"assets": [
+	  "hot_sauce",
+	  "candies4",
+      "cookies"
+	],
+	"letter_contents": [
+	  "I want something that burns my mouth and makes me regret every decision I've ever made. The hotter the better!",
+	  "I want a sweet brown treat. Not a drink, not a cake, just a little piece of chocolate.",
+      "Dear Santa, I want cookies with little pieces of chocolate inside. Not chocolate cookies, regular cookies with chocolate bits!"
+	]
+  },
+  {
+	"names": [
+	  "Big Dumbbell",
+	  "Small Dumbbell",
+      "Ping Pong Racket"
+	],
+	"assets": [
+	  "dumbbell1",
+	  "dumbbell2",
+      "racket"
+	],
+	"letter_contents": [
+	  "I've decided to become a bodybuilder. I need the heaviest black weight you can find. My arms are ready!",
+	  "I want to exercise, but I'm not very strong yet. Can I have a small blue weight that I can lift with one hand?",
+      "I want to play table tennis! I already have a ball, so all I need is the thing you hit it with."
+	]
+  },
+  {
+	"names": [
+	  "Grenade",
+	  "Sniper Rifle",
+      "Revolver"
+	],
+	"assets": [
+	  "grenade",
+	  "gun1",
+      "gun2"
+	],
+	"letter_contents": [
+	  "I want something round that I can throw at my enemies in my video game. It should explode after a few seconds!",
+	  "I want a very long gun with a scope. I like playing games where you can see enemies from really far away.",
+      "I want a small handgun with a rotating cylinder. Six shots should be enough."
+	]
+  },
+  {
+	"names": [
+	  "Nerf Gun",
+	  "Sword",
+      "Toy Pickaxe"
+	],
+	"assets": [
+	  "gun3",
+	  "sword",
+      "pickaxe"
+	],
+	"letter_contents": [
+	  "I want a gun that shoots little foam darts. My parents say real guns are dangerous, so this is the next best thing!",
+	  "I want to become a knight! Please send me a long metal blade that I can swing around dramatically.",
+      "I want to be just like Steve from Minecraft. I need a tool for mining stone, preferably with a wooden handle."
+	]
+  },
+  {
+	"names": [
+	  "AA Batteries",
+	  "Calculator",
+      "Stapler"
+	],
+	"assets": [
+	  "batteries",
+	  "calculator",
+      "stapler"
+	],
+	"letter_contents": [
+	  "My toys stopped working. They need two small cylindrical power sources, each with a positive and negative end.",
+	  "I need a device that can multiply, divide, and occasionally make me feel bad about my math grades.",
+      "I have too many loose papers. Can I get something that joins them together using little metal pins?"
+	]
+  },
+  {
+	"names": [
+	  "Kodak Camera",
+	  "Computer Mouse",
+      "White Cat Lamp"
+	],
+	"assets": [
+	  "kodak_camera",
+	  "mouse_box",
+      "cat_lamp"
+	],
+	"letter_contents": [
+	  "I want to take pictures! Please get me a camera from that yellow and black photography company. I want to capture memories forever.",
+	  "My computer is impossible to control without one. I need something that moves a cursor around the screen. It doesn't have to be a real animal.",
+      "I want a lamp shaped like a cat. It should be white, and I want it to light up my room at night."
+	]
+  },
+  {
+	"names": [
+	  "Portal Love Cube",
+	  "Wooden Cube Set",
+      "Rubik's Cube"
+	],
+	"assets": [
+	  "cube",
+	  "cubes_red",
+      "rubiks_cube"
+	],
+	"letter_contents": [
+	  "I want the little weighted companion cube from that game with the portals. It has a heart on it and I love it.",
+	  "I need exactly three wooden blocks. One red, one blue, and one green. Please don't send me four!",
+      "I want a colorful puzzle cube with six sides. Each side should have nine little squares that I can twist around."
+	]
+  },
+  {
+	"names": [
+	  "Red Spinner",
+	  "Yellow Spinner",
+      "Blue Flying Orb"
+	],
+	"assets": [
+	  "spinner2",
+	  "spinner1",
+      "flying_orb"
+	],
+	"letter_contents": [
+	  "I want a red toy that spins really fast when you flick it. It's very satisfying to watch!",
+	  "My friend has a red one, but I want the same thing in yellow. It should spin on a little central bearing.",
+      "I want a blue glowing ball that can float around in the air without anyone holding it. Science is awesome!"
+	]
+  },
+  {
+	"names": [
+	  "Scissors",
+	  "Guitar",
+      "White Remote"
+	],
+	"assets": [
+	  "scissors",
+	  "guitar",
+      "remote"
+	],
+	"letter_contents": [
+	  "I need something with two blades joined in the middle. It should be able to cut paper, but please don't wrap it with the sharp ends exposed.",
+	  "I want to learn how to play music. Please get me an instrument with strings that I can strum!",
+      "My television is stuck on the news channel. I need a small white device with buttons that can change it."
+	]
+  },
+  {
+	"names": [
+	  "White Cat Lamp",
+	  "Blue Flying Orb",
+      "Voodoo Doll"
+	],
+	"assets": [
+	  "cat_lamp",
+	  "flying_orb",
+      "plush5"
+	],
+	"letter_contents": [
+	  "I want something that glows in the dark and looks like a small white cat. It doesn't need to purr.",
+	  "I saw something floating in the sky last night. It was blue and glowing. I want one for my bedroom.",
+      "I want a doll that looks a little creepy. Something I can put on my shelf and blame when things go wrong."
+	]
+  }
 ]

@@ -41,6 +41,7 @@ func show_game() -> void:
 
 func decide(defect: bool) -> void:
 	if day_manager.current_pair.is_defective() != defect:
+		#print("MISTAKE!")
 		mistakes += 1
 		if mistakes == 3:
 			end_game(false)

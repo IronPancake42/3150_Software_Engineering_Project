@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cex0d5cyn7whg"
-path="res://.godot/imported/baking powder.png-86f8ed0b6d4f9ea00ff662b090f17712.ctex"
+uid="uid://dbvbt1cvufkwu"
+path="res://.godot/imported/spinner1.png-c1e70f01ee093dfcbb87da21844a65a0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures_psx/baking powder.png"
-dest_files=["res://.godot/imported/baking powder.png-86f8ed0b6d4f9ea00ff662b090f17712.ctex"]
+source_file="res://assets/textures/spinner1.png"
+dest_files=["res://.godot/imported/spinner1.png-c1e70f01ee093dfcbb87da21844a65a0.ctex"]
 
 [params]
 

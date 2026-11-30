@@ -54,6 +54,7 @@ offset_top = 114.0
 offset_right = 1135.0
 offset_bottom = 462.0
 theme_override_colors/font_color = Color(0.057821326, 0.027939295, 0.0035479718, 1)
+theme_override_font_sizes/font_size = 24
 autowrap_mode = 3
 
 [node name="DayCounterLabel" type="Label" parent="UI" unique_id=889182464]

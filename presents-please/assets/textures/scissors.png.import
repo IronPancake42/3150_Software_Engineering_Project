@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bpu80xilqksuw"
-path="res://.godot/imported/spinner.png-acb7fb11b2872553399e8832244a9ada.ctex"
+uid="uid://6hbg2e660a8y"
+path="res://.godot/imported/scissors.png-6950f7be177a3b809cbcc9fba7481fea.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/textures_psx/spinner.png"
-dest_files=["res://.godot/imported/spinner.png-acb7fb11b2872553399e8832244a9ada.ctex"]
+source_file="res://assets/textures/scissors.png"
+dest_files=["res://.godot/imported/scissors.png-6950f7be177a3b809cbcc9fba7481fea.ctex"]
 
 [params]
 
