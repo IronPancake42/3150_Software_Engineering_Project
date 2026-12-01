@@ -41,5 +41,16 @@ text = "QUIT"
 script = ExtResource("2_vfskp")
 metadata/_custom_type_script = "uid://clsl760g6fylg"
 
+[node name="Label" type="Label" parent="." unique_id=2021855229]
+layout_mode = 0
+offset_left = 381.0
+offset_top = 131.0
+offset_right = 779.0
+offset_bottom = 198.0
+theme_override_colors/font_outline_color = Color(0.52679324, 8.5432083e-07, 2.8878452e-07, 1)
+theme_override_constants/outline_size = 20
+theme_override_font_sizes/font_size = 44
+text = "Presents, Please!"
+
 [connection signal="pressed" from="PlayButton" to="." method="_on_play_button_pressed"]
 [connection signal="pressed" from="QuitButton" to="." method="_on_quit_button_pressed"]
